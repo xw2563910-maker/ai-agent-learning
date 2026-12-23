@@ -19,5 +19,5 @@ response = client.chat.completions.create(
     reasoning_effort="high",
     extra_body={"thinking": {"type": "enabled"}},
 )
-
+print(response)
 print(response.choices[0].message.content)
